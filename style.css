@@ -1,0 +1,29 @@
+body{
+    background-color: rgb(219, 219, 219);
+    /* background-image: ; */
+}
+
+h2{
+    font-size: 40px;
+    color: rgb(39, 150, 54);
+    text-transform: lowercase;
+    text-align: left;
+    letter-spacing: 5px;
+    font-size: 45px;
+    text-shadow: 3px 3px 4px black;
+}
+
+.blue{
+    color: blue;
+}
+*{
+    margin: 0;
+    padding: 0;
+}
+#title{
+    color: green;
+}
+
+p{
+    color: aqua;
+}

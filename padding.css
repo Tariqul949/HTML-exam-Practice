@@ -1,0 +1,26 @@
+
+.left, .right{
+    width: 200px;
+    height: 300px;
+    margin: 5px;
+    display: inline-block;
+}
+.left{
+    border: 2px solid rgb(22, 21, 21);
+    background-color: rgb(241, 60, 60); 
+    color: rgb(22, 22, 22);
+    padding: 20px;
+}
+.left:hover,
+.right:hover{
+    background-color: blue;
+    font-size: 100px;
+    
+}
+.right{
+    border: 2px solid crimson;
+    background-color: aqua;
+    color: rgb(1, 19, 19);
+    padding: 20px; 
+
+}
