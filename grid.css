@@ -1,0 +1,46 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+/*grid css */
+body{
+    background-color: aliceblue;
+}
+.content{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    /* background-color: red;
+    /* justify-items: center;
+    align-items: flex-end;
+    height: 500px; */
+}
+.box{
+    border: 1px solid bisque;
+    background-color: wheat;
+    /* height: 100px;
+    width: 100px; */
+}
+
+/* Display Responce*/
+@media (max-width: 576px){
+    .content{
+        grid-template-columns: 1fr;
+    }
+    h1{
+        font-size: 15px;
+    }
+    .box{
+        background-color: aqua;
+    }
+}
+@media(min-width: 577px) and (max-width: 768px){
+    .content{
+        grid-template-columns: repeat(2, 1fr);
+    }
+    h1{
+        font-size: 20px;
+    }
+
+}
